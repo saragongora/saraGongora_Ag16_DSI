@@ -1,0 +1,390 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TechNova Soluções Digitais</title>
+
+    <!-- W3.CSS -->
+    <link rel="stylesheet" href="https://www.w3schools.com/w3css/4/w3.css">
+
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f1f1f1;
+        }
+
+        /* Sidebar */
+        .sidebar {
+            width: 120px;
+            background-color: #222;
+        }
+
+        .sidebar i,
+        .sidebar p {
+            color: white;
+        }
+
+        .sidebar .w3-bar-item:hover {
+            background-color: #000 !important;
+        }
+
+        .main {
+            margin-left: 120px;
+        }
+
+        .logo {
+            width: 100px;
+            margin-top: 15px;
+            margin-bottom: 15px;
+        }
+
+        /* Título principal */
+        .titulo-site {
+            color: #0d47a1;
+            font-weight: bold;
+        }
+
+        .slogan {
+            color: #555;
+            font-style: italic;
+        }
+
+        section {
+            min-height: 100vh;
+        }
+
+        footer {
+            background-color: #222;
+            color: white;
+            padding: 20px;
+            margin-top: 40px;
+        }
+
+        footer a {
+            color: white;
+            margin: 0 10px;
+            text-decoration: none;
+        }
+
+        footer a:hover {
+            color: #2196F3;
+        }
+
+        .parceiro {
+            max-width: 200px;
+            margin: 20px auto;
+        }
+
+        .faq-card {
+            margin-bottom: 20px;
+        }
+
+        .mySlides {
+            display: none;
+        }
+
+        .w3-display-container {
+            margin-top: 20px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- SIDEBAR -->
+    <nav class="w3-sidebar w3-bar-block w3-small w3-center sidebar">
+
+        <img src="imagens/logo_escuro.png" alt="Logo" class="logo">
+
+        <a href="#home" class="w3-bar-item w3-button w3-padding-large">
+            <i class="fa fa-house w3-xxlarge"></i>
+            <p>HOME</p>
+        </a>
+
+        <a href="#parceiros" class="w3-bar-item w3-button w3-padding-large">
+            <i class="fa fa-handshake w3-xxlarge"></i>
+            <p>PARCEIROS</p>
+        </a>
+
+        <a href="#servicos" class="w3-bar-item w3-button w3-padding-large">
+            <i class="fa fa-laptop-code w3-xxlarge"></i>
+            <p>SERVIÇOS</p>
+        </a>
+
+        <a href="#faq" class="w3-bar-item w3-button w3-padding-large">
+            <i class="fa fa-circle-question w3-xxlarge"></i>
+            <p>FAQ</p>
+        </a>
+
+    </nav>
+
+    <!-- CONTEÚDO PRINCIPAL -->
+    <div class="main">
+
+        <!-- HOME -->
+        <section id="home" class="w3-container w3-padding-64">
+
+            <header class="w3-center">
+                <img src="imagens/logo_claro.png" alt="Logo" width="150">
+                <h1 class="titulo-site">TechNova Soluções Digitais</h1>
+                <h3 class="slogan">Inovação que conecta o futuro</h3>
+            </header>
+
+            <div class="w3-content">
+
+                <img src="imagens/empresa.jpg" alt="Empresa" class="w3-image w3-round-large w3-margin-top">
+
+                <h2>Quem Somos</h2>
+
+                <p>
+                    A TechNova Soluções Digitais é uma empresa especializada
+                    em desenvolvimento de sistemas, websites, aplicativos móveis
+                    e soluções tecnológicas para empresas de todos os portes.
+                </p>
+
+                <h2>História</h2>
+
+                <p>
+                    Fundada com o objetivo de transformar ideias em soluções digitais,
+                    a TechNova busca oferecer tecnologia moderna e acessível para
+                    impulsionar negócios e aproximar empresas de seus clientes.
+                </p>
+
+                <h2>Missão</h2>
+
+                <p>
+                    Desenvolver soluções inovadoras e eficientes que contribuam para
+                    o crescimento dos nossos clientes.
+                </p>
+
+                <h2>Visão</h2>
+
+                <p>
+                    Tornar-se referência nacional em tecnologia, inovação e qualidade
+                    no desenvolvimento de soluções digitais.
+                </p>
+
+                <h2>Valores</h2>
+
+                <ul>
+                    <li>Ética</li>
+                    <li>Inovação</li>
+                    <li>Comprometimento</li>
+                    <li>Qualidade</li>
+                    <li>Responsabilidade</li>
+                    <li>Respeito aos clientes</li>
+                </ul>
+
+            </div>
+
+            <footer class="w3-center">
+                <p>📧 contato@technova.com.br</p>
+                <p>📞 (15) 3333-4444</p>
+
+                <a href="#"><i class="fab fa-facebook fa-2x"></i></a>
+                <a href="#"><i class="fab fa-instagram fa-2x"></i></a>
+                <a href="#"><i class="fab fa-linkedin fa-2x"></i></a>
+            </footer>
+
+        </section>
+
+        <!-- PARCEIROS -->
+        <section id="parceiros" class="w3-container w3-padding-64 w3-white">
+
+            <header class="w3-center">
+                <img src="imagens/logo_branco.png" alt="Logo" width="150">
+                <h1 class="titulo-site">TechNova Soluções Digitais</h1>
+                <h3 class="slogan">Inovação que conecta o futuro</h3>
+            </header>
+
+            <h2 class="w3-center">Empresas Parceiras</h2>
+
+            <div class="w3-row-padding w3-center">
+
+                <div class="w3-third">
+                    <img src="imagens/parceiro1.png" alt="Parceiro 1" class="parceiro">
+                </div>
+
+                <div class="w3-third">
+                    <img src="imagens/parceiro2.png" alt="Parceiro 2" class="parceiro">
+                </div>
+
+                <div class="w3-third">
+                    <img src="imagens/parceiro3.png" alt="Parceiro 3" class="parceiro">
+                </div>
+
+            </div>
+
+            <footer class="w3-center">
+                <p>📧 contato@technova.com.br</p>
+                <p>📞 (15) 3333-4444</p>
+
+                <a href="#"><i class="fab fa-facebook fa-2x"></i></a>
+                <a href="#"><i class="fab fa-instagram fa-2x"></i></a>
+                <a href="#"><i class="fab fa-linkedin fa-2x"></i></a>
+            </footer>
+
+        </section>
+
+        <!-- SERVIÇOS -->
+        <section id="servicos" class="w3-container w3-padding-64 w3-light-grey">
+
+            <header class="w3-center">
+                <img src="imagens/logo_claro.png" alt="Logo" width="150">
+                <h1 class="titulo-site">TechNova Soluções Digitais</h1>
+                <h3 class="slogan">Inovação que conecta o futuro</h3>
+            </header>
+
+            <h2 class="w3-center">Nossos Serviços</h2>
+
+            <div class="w3-content w3-display-container" style="max-width:800px">
+
+                <!-- Slide 1 -->
+                <div class="mySlides">
+                    <img src="imagens/servico1.jpg" style="width:100%" alt="Desenvolvimento de Sites">
+
+                    <div class="w3-container w3-white w3-padding">
+                        <h3>Desenvolvimento de Sites</h3>
+                        <p>
+                            Criação de websites modernos, responsivos e otimizados
+                            para empresas de todos os portes.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Slide 2 -->
+                <div class="mySlides">
+                    <img src="imagens/servico2.png" style="width:100%" alt="Sistemas Web">
+
+                    <div class="w3-container w3-white w3-padding">
+                        <h3>Sistemas Web</h3>
+                        <p>
+                            Desenvolvimento de sistemas personalizados para controle
+                            financeiro, estoque, vendas e gestão empresarial.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Slide 3 -->
+                <div class="mySlides">
+                    <img src="imagens/servico3.jpg" style="width:100%" alt="Aplicativos Mobile">
+
+                    <div class="w3-container w3-white w3-padding">
+                        <h3>Aplicativos Mobile</h3>
+                        <p>
+                            Aplicativos Android e iOS desenvolvidos sob medida para
+                            aproximar sua empresa dos clientes.
+                        </p>
+                    </div>
+                </div>
+
+                <button class="w3-button w3-black w3-display-left" onclick="plusDivs(-1)">
+                    &#10094;
+                </button>
+
+                <button class="w3-button w3-black w3-display-right" onclick="plusDivs(1)">
+                    &#10095;
+                </button>
+
+            </div>
+
+        </section>
+
+        <!-- FAQ -->
+        <section id="faq" class="w3-container w3-padding-64">
+
+            <header class="w3-center">
+                <img src="imagens/logo_claro.png" alt="Logo" width="150">
+                <h1 class="titulo-site">TechNova Soluções Digitais</h1>
+                <h3 class="slogan">Inovação que conecta o futuro</h3>
+            </header>
+
+            <h2>Perguntas Frequentes</h2>
+
+            <div class="w3-card w3-padding faq-card">
+                <h4>1. Quais serviços a TechNova oferece?</h4>
+                <p>
+                    Desenvolvimento de sites, sistemas web, aplicativos e consultoria tecnológica.
+                </p>
+            </div>
+
+            <div class="w3-card w3-padding faq-card">
+                <h4>2. Como solicitar um orçamento?</h4>
+                <p>
+                    Você pode entrar em contato pelo e-mail ou telefone informados no rodapé.
+                </p>
+            </div>
+
+            <div class="w3-card w3-padding faq-card">
+                <h4>3. A empresa oferece suporte técnico?</h4>
+                <p>
+                    Sim. Nossa equipe presta suporte para todos os projetos desenvolvidos.
+                </p>
+            </div>
+
+            <div class="w3-card w3-padding faq-card">
+                <h4>4. Os projetos são personalizados?</h4>
+                <p>
+                    Sim. Cada solução é criada de acordo com as necessidades do cliente.
+                </p>
+            </div>
+
+            <div class="w3-card w3-padding faq-card">
+                <h4>5. Qual o prazo médio para desenvolvimento?</h4>
+                <p>
+                    O prazo varia conforme a complexidade do projeto e os requisitos definidos.
+                </p>
+            </div>
+
+            <footer class="w3-center">
+                <p>📧 contato@technova.com.br</p>
+                <p>📞 (15) 3333-4444</p>
+
+                <a href="#"><i class="fab fa-facebook fa-2x"></i></a>
+                <a href="#"><i class="fab fa-instagram fa-2x"></i></a>
+                <a href="#"><i class="fab fa-linkedin fa-2x"></i></a>
+            </footer>
+
+        </section>
+
+    </div>
+
+    <script>
+
+        let slideIndex = 1;
+        showDivs(slideIndex);
+
+        function plusDivs(n) {
+            showDivs(slideIndex += n);
+        }
+
+        function showDivs(n) {
+
+            let i;
+            let x = document.getElementsByClassName("mySlides");
+
+            if (n > x.length) {
+                slideIndex = 1;
+            }
+
+            if (n < 1) {
+                slideIndex = x.length;
+            }
+
+            for (i = 0; i < x.length; i++) {
+                x[i].style.display = "none";
+            }
+
+            x[slideIndex - 1].style.display = "block";
+        }
+
+    </script>
+
+</body>
+
+</html>
